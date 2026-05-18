@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#06111f" />
+    <meta name="description" content="SonKuPik — Asisten EQ Lapangan untuk membaca spectrum, menemukan feedback, dan membantu merapikan tonal balance sound system." />
+    <meta name="application-name" content="SonKuPik" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="SonKuPik" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="SonKuPik — Asisten EQ Lapangan" />
+    <meta property="og:description" content="Analyzer spectrum dan asisten EQ lapangan untuk membantu sound engineer membaca tonal balance secara cepat." />
+    <meta property="og:url" content="https://masarray.github.io/skp/" />
+    <meta property="og:image" content="https://masarray.github.io/skp/icons/skp-icon-1024.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SonKuPik — Asisten EQ Lapangan" />
+    <meta name="twitter:description" content="Analyzer spectrum dan asisten EQ lapangan untuk membantu sound engineer membaca tonal balance secara cepat." />
+    <meta name="twitter:image" content="https://masarray.github.io/skp/icons/skp-icon-1024.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./favicon.ico" sizes="any" />
+    <link rel="icon" href="./icons/skp-icon-16.png" type="image/png" sizes="16x16" />
+    <link rel="icon" href="./icons/skp-icon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="./icons/skp-icon-64.png" type="image/png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="./icons/skp-icon-180.png" sizes="180x180" />
+    <title>SonKuPik — Asisten EQ Lapangan</title>
+    <style>
+      #app-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: grid;
+        place-items: center;
+        background:
+          radial-gradient(circle at 50% 34%, rgba(23, 220, 240, .16), transparent 31%),
+          radial-gradient(circle at 50% 110%, rgba(42, 126, 220, .12), transparent 36%),
+          linear-gradient(180deg, #02070d 0%, #07111d 100%);
+        opacity: 1;
+        transition: opacity .34s ease, visibility .34s ease;
+      }
+      #app-splash.splash-hide {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .splash-lockup {
+        display: grid;
+        justify-items: center;
+        gap: 12px;
+        transform: translateY(-2vh);
+      }
+      .splash-icon {
+        width: 92px;
+        height: 92px;
+        border-radius: 24px;
+        box-shadow: 0 0 34px rgba(30, 220, 255, .24), 0 18px 48px rgba(0,0,0,.42);
+      }
+      .splash-title {
+        font: 520 1.16rem/1 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif;
+        letter-spacing: .18em;
+        color: rgba(236, 253, 255, .96);
+        text-shadow: 0 0 18px rgba(42, 230, 255, .24);
+      }
+      .splash-subtitle {
+        margin-top: -4px;
+        font: 430 .76rem/1.2 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+        color: rgba(174, 236, 240, .74);
+      }
+    </style>
+    <script type="module" crossorigin src="/skp/assets/index-DK3WKwCZ.js"></script>
+    <link rel="stylesheet" crossorigin href="/skp/assets/index-D0LvtDB4.css">
+  </head>
+  <body>
+    <div id="app-splash" aria-hidden="true">
+      <div class="splash-lockup">
+        <img class="splash-icon" src="./icons/skp-icon-192.png" alt="" />
+        <div class="splash-title">SONKUPIK</div>
+        <div class="splash-subtitle">Asisten EQ Lapangan</div>
+      </div>
+    </div>
+    <div id="root"></div>
+  </body>
+</html>
